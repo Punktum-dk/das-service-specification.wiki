@@ -6,5 +6,5 @@ This Wiki is aimed at supporting the DAS Service specification, especially in re
 
 | DAS             | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
-| Service version | 1.4.0         | 1.4.0         |
-| Specification revision | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) |
+| Service version | 1.4.0         | 2.0.0 beta 1  |
+| Specification revision | [1.15](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/1.15) | [2.0](https://github.com/DK-Hostmaster/das-service-specification/releases/tag/2.0) |
