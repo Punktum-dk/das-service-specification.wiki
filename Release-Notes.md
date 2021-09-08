@@ -1,6 +1,4 @@
 # Release 2.0.0
 
-- The are no changes to the protocol specified, only internal implementation as the service has been altered to adhere to the new process for waiting list handling. The new process addresses an old issue with timing, which have been very hard to reproduce, where the status indicating and offering on waiting list would not be correct.
-
-With the new process domain names are removed from the zone and the WHOIS data base as domain objects, providing a more clean cut and implementation leaving no room for this kind of errors. See [DAS Service Specification](https://github.com/DK-Hostmaster/das-service-specification)
+- The are no changes to the protocol specified, only internal implementation as the service has been altered to adhere to the new process for waiting list handling. The new process addresses an old issue with timing, which have been very hard to reproduce, where the status indicating and offering on waiting list would not be correct. With the new process domain names are removed from the zone and the WHOIS data base as domain objects, providing a more clean cut and implementation leaving no room for this kind of errors. See [DAS Service Specification](https://github.com/DK-Hostmaster/das-service-specification)
 
